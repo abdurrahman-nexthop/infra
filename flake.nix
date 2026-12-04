@@ -36,7 +36,7 @@
     };
 
     neorex = {
-      url = "github:abuibrahim/neorex";
+      url = "github:alexrlocke/neorex";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
