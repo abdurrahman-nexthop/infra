@@ -310,11 +310,11 @@
         "uv2nix": "uv2nix"
       },
       "locked": {
-        "lastModified": 1798064965,
-        "narHash": "sha256-dIljXAuVjDWF54SFlipfNEiOzQNmPdc0OhWG1P7sIms=",
+        "lastModified": 1798067572,
+        "narHash": "sha256-n4/sKKCxHZqnmIkUYV3CFRAWF73G6icZBIMy7EeTqU0=",
         "owner": "nexthop-ai",
         "repo": "nh",
-        "rev": "75464b07bc200ffe286b436e8e6a95aa842337ae",
+        "rev": "2ae1fd6b1b391eb1bec8e1ecc791faec134924ae",
         "type": "github"
       },
       "original": {
@@ -511,10 +511,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1798054918,
-        "narHash": "sha256-oBP4bYpPnyklboVAvuLKp7z+OWL0JS1+PrUN6YgJ/Ko=",
+        "lastModified": 1798065474,
+        "narHash": "sha256-UjxH88I7XJw1ulL1nkEEbkk3gc9P5I+QTcrIpy5eyeI=",
         "type": "tarball",
-        "url": "https://pkgs.superlogical.com/rex/nix/snapshot/1.1.0-snapshot.3771.tar.gz"
+        "url": "https://pkgs.superlogical.com/rex/nix/snapshot/1.1.0-snapshot.3779.tar.gz"
       },
       "original": {
         "type": "tarball",
