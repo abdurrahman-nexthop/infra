@@ -35,9 +35,9 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    rex-nvim = {
-      url = "github:floatdrop/rex.nvim";
-      flake = false;
+    neorex = {
+      url = "github:alexrlocke/neorex";
+      inputs.nixpkgs.follows = "nixpkgs";
     };
 
     rex = {
